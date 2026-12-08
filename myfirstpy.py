@@ -1,4 +1,3 @@
-
 import time
 import argparse
 
@@ -12,12 +11,12 @@ def parse_input():
         help='number of round for the program to run'
         )
 
-        args = parser.parse_args()
-        return args
+    args = parser.parse_args()
+    return args
 
 if __name__ == '__main__':
 
-    for i in range(50):
+    for i in range(input.round):
          time.sleep(1)
          print(f'xxx{i}xxx')
 
