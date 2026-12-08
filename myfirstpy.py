@@ -15,7 +15,8 @@ def parse_input():
     return args
 
 if __name__ == '__main__':
-
+    input_v = parse_input()
+    
     for i in range(input_v.round):
          time.sleep(1)
          print(f'xxx{i}xxx')
