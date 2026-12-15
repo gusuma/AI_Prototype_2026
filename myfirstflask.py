@@ -106,4 +106,4 @@ def gusuma_cv():
 
 
 if __name__ == "__main__":   # run code
-    app.run(host='0.0.0.0',debug=True,port=5003)#host='localhost' = run on internet ,port=5001
+    app.run(host='0.0.0.0',debug=True,port=5018)#host='localhost' = run on internet ,port=5001
