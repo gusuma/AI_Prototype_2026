@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gusuma's CV and project portfolio">
+  <title>Gusuma | CV & Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">G</span><span>Gusuma<span class="brand-light">CV</span></span></a>
+    <nav class="nav" id="nav">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Contact <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main id="home" class="page-shell">
+    <section class="hero panel">
+      <div class="hero-cover">
+        <div class="cover-orbit orbit-one"></div><div class="cover-orbit orbit-two"></div>
+        <span class="cover-label">CURIOUS MIND · DATA-DRIVEN WORK</span>
+      </div>
+      <div class="hero-content">
+        <div class="avatar">G<span class="avatar-dot"></span></div>
+        <div class="hero-actions"><span class="availability"><i></i> Open to learning & collaboration</span></div>
+        <div class="hero-copy">
+          <p class="eyebrow">STATISTICS · AI · DATA SCIENCE</p>
+          <h1>Gusuma <span class="accent">.</span></h1>
+          <h2>Statistics Student | AI & Data Science Enthusiast</h2>
+          <p class="intro">Interested in turning data into useful insights and building practical digital solutions — from predictive models to interactive dashboards and web applications.</p>
+          <p class="location">⌖ Khon Kaen, Thailand <span>·</span> Khon Kaen University</p>
+          <div class="hero-links">
+            <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+            <a class="button button-outline" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-side-note"><span>01 / 04</span><span class="side-line"></span><span>PROFILE</span></div>
+      </div>
+    </section>
+
+    <div class="content-grid">
+      <div class="main-column">
+        <section class="panel section" id="about">
+          <div class="section-heading"><div><p class="eyebrow">A LITTLE ABOUT ME</p><h2>About</h2></div><span class="section-number">01</span></div>
+          <p class="body-copy">I am a Statistics student at Khon Kaen University with an interest in data analytics, machine learning, and technology development. My work explores how statistical thinking and AI can support real-world decisions.</p>
+          <p class="body-copy">I enjoy working across the project lifecycle: understanding a problem, preparing and analyzing data, developing models, evaluating results, and presenting findings through clear visualizations or web-based tools.</p>
+          <div class="interest-tags"><span>Applied Statistics</span><span>Machine Learning</span><span>Health Technology</span><span>Data Visualization</span><span>Web Development</span></div>
+        </section>
+
+        <section class="panel section" id="experience">
+          <div class="section-heading"><div><p class="eyebrow">LEARNING & BUILDING</p><h2>Academic background</h2></div><span class="section-number">02</span></div>
+          <div class="timeline-item">
+            <div class="timeline-logo">KKU</div>
+            <div class="timeline-content"><h3>Khon Kaen University</h3><p class="role">Department of Statistics</p><p class="muted">Undergraduate studies · Khon Kaen, Thailand</p><p class="body-copy compact">Studying statistical methods and applying data analysis and machine learning to research-oriented projects.</p></div>
+          </div>
+          <div class="divider"></div>
+          <div class="section-heading subsection"><div><p class="eyebrow">SELECTED RESEARCH</p><h2>Research focus</h2></div></div>
+          <div class="research-card">
+            <div class="research-icon">✳</div><div><h3>IN-Cube: Precision Insulin Management for Healthier Pregnancies</h3><p class="muted">AI-assisted clinical decision support · Research prototype</p><p class="body-copy compact">Developing a physician-facing decision-support concept for individualized insulin dose adjustment in pregnant patients with diabetes. The work explores time-series modeling, model evaluation, and a connected dashboard workflow.</p></div>
+          </div>
+        </section>
+
+        <section class="panel section" id="projects">
+          <div class="section-heading"><div><p class="eyebrow">SELECTED WORK</p><h2>Projects</h2></div><span class="section-number">03</span></div>
+          <article class="project-card">
+            <div class="project-top"><span class="project-index">PROJECT / 01</span><span class="project-type">AI · HEALTHCARE</span></div>
+            <div class="project-visual visual-cube"><span class="cube-shape">IN<br> CUBE</span><span class="visual-caption">PRECISION FOR TWO LIVES</span></div>
+            <h3>IN-Cube — Precision Insulin Management</h3>
+            <p class="body-copy">A research-driven AI and clinical decision-support prototype focused on insulin dose prediction for diabetes in pregnancy. Includes work on LSTM and classical machine-learning comparisons, evaluation metrics, and a physician dashboard concept.</p>
+            <div class="project-tags"><span>Python</span><span>LSTM</span><span>Machine Learning</span><span>Clinical Decision Support</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-index">PROJECT / 02</span><span class="project-type">DATA · CLIMATE</span></div>
+            <div class="project-visual visual-rain"><div class="rain-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="visual-caption">RAINFALL × AGRICULTURE</span></div>
+            <h3>Highland Rainfall & Agricultural Production Dashboard</h3>
+            <p class="body-copy">A data visualization project analyzing rainfall patterns across highland areas of Thailand and exploring how climate information overlaps with agricultural production data.</p>
+            <div class="project-tags"><span>Data Analysis</span><span>Dashboard</span><span>Climate Data</span><span>Visualization</span></div>
+            <a class="text-link" href="https://kanokwan-hongsopa.github.io/Highland_Rainfall_Project/" target="_blank" rel="noopener">View project <span>↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-index">PROJECT / 03</span><span class="project-type">MEDIA · ANALYTICS</span></div>
+            <div class="project-visual visual-signal"><div class="signal-rings"><b></b><b></b><b></b></div><span class="visual-caption">INFORMATION INTEGRITY</span></div>
+            <h3>Information Disorder & Internet Freedom Dashboard</h3>
+            <p class="body-copy">A multi-section dashboard bringing together internet freedom and disinformation-related information, with a Thailand fact-checking component to support exploration and comparison.</p>
+            <div class="project-tags"><span>Data Storytelling</span><span>Dashboard Design</span><span>Research</span></div>
+            <a class="text-link" href="https://bunyanutn-droid.github.io/Dashbaord_finall/" target="_blank" rel="noopener">View project <span>↗</span></a>
+          </article>
+        </section>
+      </div>
+
+      <aside class="side-column">
+        <section class="panel side-panel">
+          <p class="eyebrow">CORE TOOLKIT</p><h2>Skills</h2>
+          <div class="skill-group"><h3>Data & Analytics</h3><div class="skill-list"><span>Statistical Analysis</span><span>Data Cleaning</span><span>Data Visualization</span><span>Model Evaluation</span></div></div>
+          <div class="skill-group"><h3>AI & Machine Learning</h3><div class="skill-list"><span>Machine Learning</span><span>LSTM / Time Series</span><span>Regression Models</span><span>SHAP (Model Interpretation)</span></div></div>
+          <div class="skill-group"><h3>Development</h3><div class="skill-list"><span>Python</span><span>Flask</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub</span></div></div>
+          <p class="skill-note">Skills shown reflect tools and methods used or explored in current projects. Proficiency levels are not rated.</p>
+        </section>
+        <section class="panel side-panel">
+          <p class="eyebrow">WHAT DRIVES ME</p><h2>Interests</h2>
+          <ul class="interest-list"><li><span>↗</span> AI for healthcare</li><li><span>↗</span> Applied statistics</li><li><span>↗</span> Decision-support systems</li><li><span>↗</span> Data storytelling</li><li><span>↗</span> Building useful products</li></ul>
+        </section>
+        <section class="contact-panel" id="contact">
+          <p class="eyebrow">LET'S CONNECT</p><h2>Have an idea<br> worth exploring?</h2>
+          <p>I'm interested in research, learning opportunities, and collaborations around data and technology.</p>
+          <a class="button button-light" href="mailto:">Email me <span>↗</span></a>
+          <p class="edit-note">Add your email and professional links before publishing.</p>
+        </section>
+      </aside>
+    </div>
+    <footer><span>© 2026 Gusuma · Personal CV & Portfolio</span><a href="#home">Back to top ↑</a></footer>
+  </main>
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
